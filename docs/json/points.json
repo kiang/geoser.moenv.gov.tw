@@ -6439,19 +6439,6 @@
         {
             "type": "Feature",
             "properties": {
-                "id": 8734
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    121.388,
-                    25.1472
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
                 "id": 8735
             },
             "geometry": {
@@ -6472,6 +6459,19 @@
                 "coordinates": [
                     120.4943,
                     22.5834
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 8743
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.7033,
+                    23.9088
                 ]
             }
         }
