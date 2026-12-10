@@ -3527,19 +3527,6 @@
         {
             "type": "Feature",
             "properties": {
-                "id": 1294
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.4712,
-                    22.4716
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
                 "id": 1295
             },
             "geometry": {
@@ -4470,19 +4457,6 @@
                 "coordinates": [
                     121.1186,
                     24.9114
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "id": 1497
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    120.3298,
-                    22.9499
                 ]
             }
         },
@@ -5737,6 +5711,19 @@
         {
             "type": "Feature",
             "properties": {
+                "id": 6654
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.4974,
+                    24.0463
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "id": 6657
             },
             "geometry": {
@@ -5939,6 +5926,45 @@
                 "coordinates": [
                     120.9846,
                     24.0821
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 6676
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.5548,
+                    23.6779
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 6677
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.217,
+                    23.6876
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 6678
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.5528,
+                    23.6023
                 ]
             }
         },
@@ -6192,6 +6218,71 @@
         {
             "type": "Feature",
             "properties": {
+                "id": 8705
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.3873,
+                    23.7571
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 8706
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.3517,
+                    23.7866
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 8707
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.4612,
+                    23.694
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 8708
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.4457,
+                    23.6871
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 8709
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.6012,
+                    23.7118
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "id": 8710
             },
             "geometry": {
@@ -6400,6 +6491,19 @@
         {
             "type": "Feature",
             "properties": {
+                "id": 8729
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.5031,
+                    23.7267
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "id": 8730
             },
             "geometry": {
@@ -6439,6 +6543,19 @@
         {
             "type": "Feature",
             "properties": {
+                "id": 8733
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.5454,
+                    22.7709
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "id": 8735
             },
             "geometry": {
@@ -6452,6 +6569,19 @@
         {
             "type": "Feature",
             "properties": {
+                "id": 8737
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.4553,
+                    22.6294
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "id": 8738
             },
             "geometry": {
@@ -6459,6 +6589,19 @@
                 "coordinates": [
                     120.4943,
                     22.5834
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": 8741
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.2768,
+                    23.7349
                 ]
             }
         },
